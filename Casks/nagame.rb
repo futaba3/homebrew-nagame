@@ -1,6 +1,6 @@
 cask "nagame" do
-  version "1.2.0"
-  sha256 "fd11a67cca8d2fbf23f59d735a21aa6e941ce577dd3ae099119cf59d1739204f"
+  version "1.2.1"
+  sha256 "616543a1e225d2e664838cc1de7c4030ece38b36839db38f32d961677fd47dc9"
 
   # dmg は tap リポジトリ（futaba3/homebrew-nagame）の Release に置く
   url "https://github.com/futaba3/homebrew-nagame/releases/download/v#{version}/Nagame-#{version}.dmg"

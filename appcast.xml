@@ -3,6 +3,15 @@
   <channel>
     <title>Nagame</title>
     <item>
+      <title>Nagame 1.2.1</title>
+      <pubDate>Sun, 13 Dec 2026 05:58:40 GMT</pubDate>
+      <sparkle:version>1.2.1</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;Homebrew版で、天気に合わせた景色にならず、いつも晴れの景色になっていた問題を直しました。&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/futaba3/homebrew-nagame/releases/download/v1.2.1/Nagame-1.2.1.dmg" type="application/octet-stream" sparkle:edSignature="8FCy5zrs7G0xrR13oe/2c+5rtvHFLOX6YcmJi+tcvEeKn5U7wbyoLif1pjUC+nPjQRdgo23kaMhdX7eHhMUWBQ==" length="2100282" />
+    </item>
+    <item>
       <title>Nagame 1.2.0</title>
       <pubDate>Mon, 23 Nov 2026 13:26:40 GMT</pubDate>
       <sparkle:version>1.2.0</sparkle:version>
