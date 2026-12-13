@@ -48,7 +48,7 @@ brew upgrade --cask nagame
 brew uninstall --cask nagame
 ```
 
-設定（作業時間・ながめ時間・場所の設定など）もまとめて消す場合:
+作業時間・ながめ時間・場所などの設定もまとめて消す場合:
 
 ```sh
 brew uninstall --zap --cask nagame
@@ -56,7 +56,7 @@ brew uninstall --zap --cask nagame
 
 ## 注意
 
-- App Store 版を入れている場合は、先にそちらを削除してからインストールしてください
-  （または `brew install --cask --force futaba3/nagame/nagame`）。
+- App Store版が入っている場合は、先に削除してからインストールしてください。
+  削除せずに入れる場合は `--force` を付けます（`brew install --cask --force futaba3/nagame/nagame`）。
 - 天気連動のため、初回起動時に位置情報の利用を確認します。許可しない場合は、
   設定画面から場所を手動で指定できます。
