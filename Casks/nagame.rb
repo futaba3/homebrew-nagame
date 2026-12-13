@@ -1,13 +1,13 @@
 cask "nagame" do
-  version "1.2.1"
-  sha256 "616543a1e225d2e664838cc1de7c4030ece38b36839db38f32d961677fd47dc9"
+  version "1.3.0"
+  sha256 "20c641703fee19eb1baa5362a0a0d791a9608a96b2c7a0505a7390fc582e17d8"
 
   # dmg は tap リポジトリ（futaba3/homebrew-nagame）の Release に置く
   url "https://github.com/futaba3/homebrew-nagame/releases/download/v#{version}/Nagame-#{version}.dmg"
   name "Nagame"
   name "ながめ"
   desc "Menu bar app that reminds you to look into the distance every 20 minutes"
-  homepage "https://apps.apple.com/jp/app/nagame/id6775515911?mt=12"
+  homepage "https://nagame.futaba3.workers.dev/"
 
   livecheck do
     url :url

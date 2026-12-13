@@ -3,6 +3,15 @@
   <channel>
     <title>Nagame</title>
     <item>
+      <title>Nagame 1.3.0</title>
+      <pubDate>Sun, 13 Dec 2026 12:11:24 GMT</pubDate>
+      <sparkle:version>1.3.0</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;li&gt;ながめ画面でキャラクターの顔と絵文字を出さない「シンプルモード」を追加しました。設定の「一般」でオンにできます。キャラクターの形と動きはそのまま残ります。&lt;/li&gt;&lt;li&gt;一時停止しているあいだは、メニューバーに残り時間の代わりに「一時停止中」と出るようにしました。&lt;/li&gt;&lt;li&gt;設定の「プライバシーポリシー」を、NagameのWebサイトのページで開くようにしました。&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/futaba3/homebrew-nagame/releases/download/v1.3.0/Nagame-1.3.0.dmg" type="application/octet-stream" sparkle:edSignature="Rk8aFwEqwM26Q1uBoVlBoiU1/0KaZ8RtSpC2rdKbXO7K+sbVx+2a/oNe2xBaNh6CLEdYCvlS4rgDqptSmZDKDw==" length="2869377" />
+    </item>
+    <item>
       <title>Nagame 1.2.1</title>
       <pubDate>Sun, 13 Dec 2026 05:58:40 GMT</pubDate>
       <sparkle:version>1.2.1</sparkle:version>
