@@ -1,5 +1,7 @@
 # homebrew-nagame
 
+[![Nagame（ながめ）](images/og.jpg)](https://nagame.futaba3.workers.dev/)
+
 [Nagame（ながめ）](https://apps.apple.com/jp/app/nagame/id6775515911?mt=12) の Homebrew tap です。
 
 Nagame は、20分ごとに現在地の天気に連動した自然の景色と精霊を全画面に映し、
@@ -8,6 +10,9 @@ Nagame は、20分ごとに現在地の天気に連動した自然の景色と�
 
 App Store からもダウンロードできます:
 https://apps.apple.com/jp/app/nagame/id6775515911?mt=12
+
+くわしい紹介は公式サイトをご覧ください:
+https://nagame.futaba3.workers.dev/
 
 ## インストール
 
